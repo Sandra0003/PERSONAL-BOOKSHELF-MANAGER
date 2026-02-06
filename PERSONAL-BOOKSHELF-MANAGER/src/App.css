@@ -1,0 +1,18 @@
+.result{
+   border: 1px solid #ccc;
+   padding: 10px;
+   margin-bottom: 10px;
+ 
+}
+.bookShelf{
+  background-color:#f5eeee;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+button{
+  background-color: rgb(158, 220, 158);
+  margin-left: 2px;
+  border-color: #ccc;
+}
+
+
